@@ -1,0 +1,13 @@
+{
+  "name": "js-utils",
+  "version": "1.0.0",
+  "description": "一个实用的 JavaScript 工具库，包含字符串、数组、日期处理函数",
+  "main": "src/index.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": ["utils", "tools", "javascript"],
+  "author": "",
+  "license": "MIT"
+}
+
